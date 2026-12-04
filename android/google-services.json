@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "119433107171",
+    "project_id": "dogpoo-e6a82",
+    "storage_bucket": "dogpoo-e6a82.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:119433107171:android:925a1f37ad72aa3ee157d6",
+        "android_client_info": {
+          "package_name": "com.dogpoo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5lvrnMl88qQllLOavZ4yQ8IWnMPf9KWI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:119433107171:android:d8fd8ddbec1a0f49e157d6",
+        "android_client_info": {
+          "package_name": "com.example.dogpoo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5lvrnMl88qQllLOavZ4yQ8IWnMPf9KWI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
